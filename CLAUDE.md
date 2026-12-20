@@ -23,7 +23,7 @@ Cloudflare Pages에 올리는 정적 사이트. 현재 빌드는 Python 표준 �
    - 붙여넣은 글의 `in ` (예: `in IEEE Access`)과 `keywords: {...}` 줄은 삭제
    - 저자 마지막 앞에 `and` (예: `A, B, C, and S. G. Min`, 2명이면 `A and S. G. Min`)
    - 제목은 문장형(첫 글자만 대문자, 약어·고유명사 대문자 유지). 붙여넣은 Title Case를 그대로 쓰지 말 것
-   - 위치: 맨 위(최신순, DOI 번호가 클수록 최신). 항상 International Journal에 추가하고, IEEE Transactions이면서 민 교수가 제1저자/교신저자(보통 마지막 저자)이면 Transactions 섹션에도 같은 문장으로 추가
+   - 위치: 맨 위(최신순, DOI 번호가 클수록 최신). 항상 International Journal에 추가하고, IEEE Transactions이면서 민 교수가 제1저자이거나 교신저자이면 Transactions 섹션에도 (**마지막 저자 = 교신저자**, 사용자 확인됨) 같은 문장으로 추가
    - 추가 후 `python build.py`로 두 섹션 개수와 순서를 확인하고 push
 
 ## 배포
