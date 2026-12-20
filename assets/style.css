@@ -9,7 +9,7 @@ header{background:#000;height:56px;display:flex;align-items:center;justify-conte
 nav{display:flex;align-items:stretch;height:56px}
 nav>a,.dd>a{color:#fff;text-decoration:none;font:400 17px Bitter,serif;padding:0 13px;display:flex;align-items:center;height:56px;border-bottom:4px solid transparent}
 nav a.on{font-weight:700;border-bottom-color:#fff}
-nav small{font-size:11px;margin-left:4px}
+.caret{display:inline-block;width:0;height:0;margin-left:8px;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid #fff}
 .dd{position:relative}
 .ddm{display:none;position:absolute;top:56px;left:0;background:#000;min-width:150px;padding:6px 0}
 .dd:hover .ddm,.dd:focus-within .ddm{display:block}
@@ -78,7 +78,7 @@ ul.pubs li{margin:0 0 40px}
  .stu,.rg.c2,.vids.n2,.pg.c2,.pg.c3{grid-template-columns:1fr}.band.left .in{padding:0 20px}
  .ri{font-size:30px}.hh,.pn{font-size:32px}.sl{height:auto;max-height:260px}.slides{height:auto}
 }
-@media(max-width:600px){.brand span{display:none}.brand img{height:28px}header{padding:0 6px;gap:4px}nav{overflow-x:auto}nav>a,.dd>a{padding:0 3px;font-size:12px}.just,.bio,.just *{text-align:left}}
+@media(max-width:600px){.brand span{display:none}.brand img{height:28px}header{padding:0 6px;gap:4px}nav{overflow-x:auto}nav>a,.dd>a{padding:0 3px;font-size:12px}.caret{margin-left:5px;border-left-width:4px;border-right-width:4px;border-top-width:6px}.just,.bio,.just *{text-align:left}}
 .sm .kr{font-size:.92em}
 .dk{color:#212121}
 .pnote{font:italic 400 17px/1.5 'Times New Roman',serif;color:#666;margin-top:4px}

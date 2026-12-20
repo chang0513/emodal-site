@@ -20,7 +20,7 @@ def layout(page, body, banner=None, title="", home=False, nav_on=None):
         on = ' class="on"' if (k == nav_on or (sub and nav_on.startswith(k + "/"))) else ""
         if sub:
             dd = "".join(f'<a href="{url(sk)}">{e(sl)}</a>' for sk, sl in sub)
-            items += f'<div class="dd"><a href="{url(sub[0][0])}"{on}>{e(l)} <small>▾</small></a><div class="ddm">{dd}</div></div>'
+            items += f'<div class="dd"><a href="{url(sub[0][0])}"{on}>{e(l)}<i class="caret"></i></a><div class="ddm">{dd}</div></div>'
         else:
             items += f'<a href="{url(k)}"{on}>{e(l)}</a>'
     seo = S.get("seo", {}).get(page, {})
