@@ -1,5 +1,5 @@
 ﻿*{box-sizing:border-box}
-body{margin:0;font:14.67px/1.75 Bitter,"Noto Serif KR",Georgia,serif;color:#212121;background:#fff}
+body{margin:0;font:14.67px/1.75 Bitter,"Noto Sans KR","Malgun Gothic",sans-serif;color:#212121;background:#fff}
 a{color:#212121}img{max-width:100%}
 header{background:#000;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;z-index:20}
 .brand{display:flex;align-items:center;gap:16px;text-decoration:none;color:#fff}
@@ -77,3 +77,4 @@ ul.pubs li{margin:0 0 40px}
  .stu,.rg.c2,.vids.n2,.pg.c2,.pg.c3{grid-template-columns:1fr}.band.left .in{padding:0 20px}
  .ri{font-size:30px}.hh,.pn{font-size:32px}.sl{height:auto;max-height:260px}.slides{height:auto}
 }
+.sm .kr{font-size:.92em}

@@ -8,7 +8,7 @@ load = lambda n: json.loads((C / f"{n}.json").read_text(encoding="utf-8"))
 e = html.escape
 S = load("site")
 FONTS = ("https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&family=Montserrat:wght@400;700"
-         "&family=Open+Sans:wght@700&family=Playfair+Display:wght@400;700&display=swap")
+         "&family=Noto+Sans+KR:wght@400;700&family=Open+Sans:wght@700&family=Playfair+Display:wght@400;700&display=swap")
 
 def url(k): return "/" if k == "index" else f"/{k}/"
 
@@ -79,7 +79,7 @@ d.forEach(function(x,i){{x.onclick=function(){{go(i)}}}});setInterval(function()
     body = ""
     for g in people["students"]:
         body += band(e(g["group"]), "left") + '<div class="wrap stu">' + "".join(
-            f'<div class="sm"><img loading="lazy" src="{e(m["photo"])}" alt="{e(m["name"])}"><div><b>{e(m["name"])}</b><br>({e(m["name_kr"])})</div></div>'
+            f'<div class="sm"><img loading="lazy" src="{e(m["photo"])}" alt="{e(m["name"])}"><div><b>{e(m["name"])}</b><br><span class="kr">({e(m["name_kr"])})</span></div></div>'
             for m in g["members"]) + "</div>"
     write("people/students", layout("people/students", body, banner=B["students"], title="Students"))
     write("people", f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/people/professor/"><link rel="canonical" href="{S["domain"]}/people/professor/">')
