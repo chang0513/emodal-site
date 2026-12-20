@@ -23,7 +23,23 @@ def layout(page, body, banner=None, title="", home=False, nav_on=None):
             items += f'<div class="dd"><a href="{url(sub[0][0])}"{on}>{e(l)} <small>▾</small></a><div class="ddm">{dd}</div></div>'
         else:
             items += f'<a href="{url(k)}"{on}>{e(l)}</a>'
-    t = S["name"] if home else f'{S["name"]} - {title}'
+    seo = S.get("seo", {}).get(page, {})
+    t = seo.get("title") or (S["name"] if home else f'{S["name"]} - {title}')
+    desc = seo.get("desc") or S["intro"][:150]
+    img = S["domain"] + (banner or S["banners"]["home"])
+    ld = ""
+    if home or page == "people/professor":
+        org = {"@type": "ResearchOrganization", "name": "EMODAL", "alternateName": S["name_full"],
+               "url": S["domain"] + "/", "logo": S["domain"] + S["logo"], "email": S["email"],
+               "address": S["address"], "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Soongsil University", "alternateName": "숭실대학교"}}
+        per = {"@type": "Person", "name": "민선기", "alternateName": ["Seun Guy Min", "Min Seun Guy", "S. G. Min"],
+               "jobTitle": "Professor", "email": S["email"], "url": S["domain"] + "/people/professor/",
+               "image": S["domain"] + S["people_photo"] if S.get("people_photo") else None,
+               "worksFor": {"@type": "CollegeOrUniversity", "name": "Soongsil University", "alternateName": "숭실대학교"},
+               "alumniOf": ["Iowa State University", "University of Wisconsin-Madison"],
+               "knowsAbout": ["Electric machines", "Motor design optimization", "Robotic actuators"]}
+        per = {k: v for k, v in per.items() if v}
+        ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [org, per]}, ensure_ascii=False) + "</script>"
     if banner:
         b = (f'<h1 class="bt">{e(S["name"])}</h1><p class="bs">{e(S["tagline"])}</p>' if home
              else f'<h1 class="bt">{e(title)}</h1>')
@@ -32,8 +48,8 @@ def layout(page, body, banner=None, title="", home=False, nav_on=None):
         ban = ""
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(t)}</title><meta name="description" content="{e(S["intro"][:150])}">
-<link rel="canonical" href="{S["domain"]}{url(page)}"><meta property="og:title" content="{e(t)}">
+<title>{e(t)}</title><meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{S["domain"]}{url(page)}"><meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:image" content="{e(img)}"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{ld}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}"><link rel="stylesheet" href="/assets/style.css"></head><body>
 <header><a class="brand" href="/"><img src="{e(S["logo"])}" alt="SSU"><span>{e(S["name"])}</span></a><nav>{items}</nav></header>
