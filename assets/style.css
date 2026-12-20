@@ -55,7 +55,7 @@ ul.sq li{margin:6px 0}
 .stu{display:grid;grid-template-columns:1fr 1fr;gap:30px 0;max-width:760px;padding:26px 0 30px}
 .sm{display:flex;gap:18px}
 .sm img{width:170px;height:auto;align-self:flex-start;flex:none}
-.sm b{font-size:16px;line-height:2}
+.sm>div{font-weight:700;font-size:16px;line-height:2}
 .ri{font:700 44px "Times New Roman",serif;text-align:center;text-decoration:underline;margin:36px 0 30px}
 .rg{display:grid;gap:20px 30px;padding-top:24px;padding-bottom:24px}
 .rg.c2{grid-template-columns:1fr 1fr}
