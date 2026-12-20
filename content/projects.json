@@ -1,0 +1,25 @@
+[
+ {
+  "group": "Robotics Actuator",
+  "images": [
+   "/assets/img/proj01.jpg",
+   "/assets/img/proj02.jpg",
+   "/assets/img/proj03.jpg",
+   "/assets/img/proj04.png"
+  ]
+ },
+ {
+  "group": "Space & Aerospace System",
+  "images": [
+   "/assets/img/proj05.jpg",
+   "",
+   "/assets/img/proj07.png"
+  ]
+ },
+ {
+  "group": "Semiconductor Precision System",
+  "images": [
+   ""
+  ]
+ }
+]

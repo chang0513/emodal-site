@@ -1,0 +1,268 @@
+[
+ {
+  "year": 2026,
+  "title": "An enhanced analytical framework for flux-switching permanent magnet machines incorporating practical magnet geometry",
+  "authors": "J. H. Kim, C. H. Bae,, S. G. Min",
+  "venue": "IEEE Transactions on Magnetics, doi: 10.1109/TMAG.2026.3753833",
+  "links": {}
+ },
+ {
+  "year": 2026,
+  "title": "A reduced-sector subdomain and lumped-network hybrid model for saturation-aware analysis of SPMSMs in CMG gimbal systems",
+  "authors": "D. Kim, S. G. Min",
+  "venue": "IEEE Transactions on Aerospace and Electronic Systems, doi: 10.1109/TAES.2026.3748912",
+  "links": {}
+ },
+ {
+  "year": 2026,
+  "title": "Analytical modeling of vernier permanent magnet synchronous machines with multiple irregular geometries",
+  "authors": "S. B. Sim, J. H. Seol, H. K. Lee, D. Kim,, S. G. Min",
+  "venue": "IEEE Transactions on Magnetics, doi: 10.1109/TMAG.2026.3746844",
+  "links": {}
+ },
+ {
+  "year": 2026,
+  "title": "Vernier permanent magnet gimbal motors for control moment gyroscopes: design, optimization, and validation",
+  "authors": "H. K. Lee, S. B. Sim, J. H. Seol,, S. G. Min",
+  "venue": "IEEE Transactions on Aerospace and Electronic Systems, vol. 62, pp. 14297-14310, 2026",
+  "links": {}
+ },
+ {
+  "year": 2025,
+  "title": "A one-dimensional exact optimization framework for permanent magnet synchronous machine design",
+  "authors": "D. H. Min, S. G. Min",
+  "venue": "IEEE Access, vol. 13, pp. 204325-204336, 2025",
+  "links": {}
+ },
+ {
+  "year": 2025,
+  "title": "Machine learning-driven framework for optimal split ratio determination in PMSM design",
+  "authors": "J. H. Lee, D. H. Min, J. H. Park,, S. G. Min",
+  "venue": "IEEE Access, vol. 13, pp. 170601-170618, 2025",
+  "links": {}
+ },
+ {
+  "year": 2025,
+  "title": "Design optimization of control moment gyroscope spin motor under power-limited conditions",
+  "authors": "J. H. Park, B. Sarlioglu,, S. G. Min",
+  "venue": "IEEE Transactions on Aerospace and Electronic Systems, vol. 61, no. 6, pp. 18191-18205, Dec. 2025",
+  "links": {}
+ },
+ {
+  "year": 2025,
+  "title": "Data-driven optimization of aspect ratio in permanent magnet machines using deep learning and SHAP analysis",
+  "authors": "K. J. Kim, J. H. Park, D. H. Min,, S. G. Min",
+  "venue": "IEEE Access, vol. 13, pp. 122164-122174, 2025",
+  "links": {}
+ },
+ {
+  "year": 2025,
+  "title": "Short-circuit fault-tolerant operation of modular and reconfigurable six-phase PMSM drive",
+  "authors": "W. Lee, J. Im, S. G. Min, R. A. Torres, H. Kim,, B. Sarlioglu",
+  "venue": "IEEE Journal of Emerging and Selected Topics in Power Electronics, vol. 13, no. 6, pp. 6986-6995, Dec. 2025",
+  "links": {}
+ },
+ {
+  "year": 2025,
+  "title": "Single-step design methodology for PM motors in control moment gyroscopes based on practical slot-filling factor formula",
+  "authors": "K. H. Jeong, S. G. Min",
+  "venue": "IEEE Transactions on Aerospace and Electronic Systems, vol. 61, no. 5, pp. 14100-14112, Oct. 2025",
+  "links": {}
+ },
+ {
+  "year": 2025,
+  "title": "Specific torque optimization of control moment gyroscope motor based on linear regression technique",
+  "authors": "J. H. Kim, S. G. Min",
+  "venue": "IEEE Transactions on Aerospace and Electronic Systems, vol. 61, no. 4, pp. 8210-8224, Aug. 2025",
+  "links": {}
+ },
+ {
+  "year": 2024,
+  "title": "Design technique of open-slot surface-mounted PM machines using coenergy-based subdomain model and teaching-learning-based optimization algorithm",
+  "authors": "D. H. Lee, S. G. Min",
+  "venue": "IEEE Access, vol. 12, pp. 88492-88505, 2024",
+  "links": {}
+ },
+ {
+  "year": 2024,
+  "title": "Comparative analysis of inner and outer rotor surface PM machines based on optimization dataset",
+  "authors": "D. M. Choi, S. G. Min",
+  "venue": "IEEE Access, vol. 12, pp. 81925-81937, 2024",
+  "links": {}
+ },
+ {
+  "year": 2024,
+  "title": "Optimal split ratio for high torque density PM machines based on analytical determination",
+  "authors": "D. H. Min, S. G. Min",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 10, no. 4, pp. 8758-8770, Dec. 2024",
+  "links": {}
+ },
+ {
+  "year": 2024,
+  "title": "Power-constrained design optimization of PM machines for low-power low-voltage and high-torque applications",
+  "authors": "J. H. Park, S. G. Min",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 10, no. 3, pp. 7127-7139, Sep. 2024",
+  "links": {}
+ },
+ {
+  "year": 2024,
+  "title": "Data-driven electromagnetic-thermal coupling optimization of permanent magnet machines for UAVs",
+  "authors": "C. H. Bae, S. G. Min",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 10, no. 3, pp. 6473-6487, Sep. 2024",
+  "links": {}
+ },
+ {
+  "year": 2024,
+  "title": "Fault-tolerant operation of six-phase permanent magnet motor drive with open-circuit failures",
+  "authors": "W. Lee, S. G. Min,, B. Sarlioglu",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 10, no. 3, pp. 5910-5920, Sep. 2024",
+  "links": {}
+ },
+ {
+  "year": 2024,
+  "title": "Manufacturing-based design methodology of permanent magnet machines considering practical slot-filling factor",
+  "authors": "H. J. Lee, S. G. Min",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 10, no. 2, pp. 3756-3769, Jun. 2024",
+  "links": {}
+ },
+ {
+  "year": 2024,
+  "title": "Artificial Hunting Optimization: A novel method for design optimization of permanent magnet machines",
+  "authors": "S. B. Bae, D. S. Choi,, S. G. Min",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 10, no. 2, pp. 3305-3319, Jun. 2024",
+  "links": {}
+ },
+ {
+  "year": 2024,
+  "title": "Investigation of key parameters on cogging torque in permanent magnet machines based on dominant harmonic contents",
+  "authors": "S. G. Min",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 10, no. 1, pp. 174-186, Mar. 2024",
+  "links": {}
+ },
+ {
+  "year": 2023,
+  "title": "Analytical modeling and optimization of PM synchronous machines using novel R262-TLBO algorithm",
+  "authors": "J. Cheon, S. B. Bae,, S. G. Min",
+  "venue": "IEEE Transactions on Magnetics, vol. 59, no. 12, pp. 1-16, Dec. 2023",
+  "links": {}
+ },
+ {
+  "year": 2022,
+  "title": "Analytical design and optimization of axial flux permanent magnet machines with slotless structure",
+  "authors": "S. G. Min",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 8, no. 2, pp. 1994-2004, Jun. 2022",
+  "links": {}
+ },
+ {
+  "year": 2021,
+  "title": "Skin effect-related AC resistance study in macroscopic scale carbon nanotube yarn applicable to high-power converter",
+  "authors": "K. T. Kim, M. S. Manoharan, M. A. T. Abdelkader, C. G. Lee, J. H. Park, A. Ahmed, S. G. Min,, J. H. Park",
+  "venue": "IEEE Transactions on Nanotechnology, vol. 20, pp. 417-424, 2021",
+  "links": {}
+ },
+ {
+  "year": 2021,
+  "title": "Modeling, investigation, and minimization of AC winding loss in slotless PM machines",
+  "authors": "S. G. Min",
+  "venue": "IEEE Transactions on Energy Conversion, vol. 36, no. 3, pp. 2249-2260, Sep. 2021",
+  "links": {}
+ },
+ {
+  "year": 2021,
+  "title": "Design and evaluation of the performance of an integrated flux-switching motor-compressor with airfoil-shaped rotor",
+  "authors": "H. Ding, Y. Li, S. G. Min, G. Nellis,, B. Sarlioglu",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 7, no. 3, pp. 1573-1588, Sep. 2021",
+  "links": {}
+ },
+ {
+  "year": 2021,
+  "title": "Integrated design method of linear PM machines considering system specifications",
+  "authors": "S. G. Min",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 7, no. 2, pp. 804-814, Jun. 2021",
+  "links": {}
+ },
+ {
+  "year": 2020,
+  "title": "A design technique for shaping of back-EMF using heuristic optimization and winding factors in brushless AC and DC machines",
+  "authors": "S. G. Min",
+  "venue": "Electric Power Components and Systems, vol. 48, no. 9-10, pp. 944-956, Oct. 2020",
+  "links": {}
+ },
+ {
+  "year": 2020,
+  "title": "Inductance calculation of coreless-type linear PM machines based on analytical field projection and coil separation method",
+  "authors": "S. G. Min",
+  "venue": "IEEE Transactions on Magnetics, vol. 56, no. 9, Art. no. 8101511, Sep. 2020",
+  "links": {}
+ },
+ {
+  "year": 2020,
+  "title": "Analytical prediction and multi-constrained nonlinear optimization of slotted linear PM motors taking into account 2-D end effects",
+  "authors": "S. G. Min, B. Sarlioglu",
+  "venue": "IEEE Transactions on Industrial Electronics, vol. 67, no. 4, pp. 2965-2976, Apr. 2020",
+  "links": {}
+ },
+ {
+  "year": 2019,
+  "title": "A comparative study of coreless-type PM linear synchronous machines with non-overlapping windings",
+  "authors": "S. G. Min, B. Sarlioglu",
+  "venue": "IEEE Transactions on Industry Applications, vol. 55, no. 3, pp. 2481-2489, May-Jun. 2019",
+  "links": {}
+ },
+ {
+  "year": 2019,
+  "title": "Fast and systematic design optimization of surface-mounted PM machines using advanced analytical models and subharmonic elimination methods",
+  "authors": "S. G. Min, B. Sarlioglu",
+  "venue": "IEEE Transactions on Magnetics, vol. 55, no. 1, Art. no. 8100216, Jan. 2019",
+  "links": {}
+ },
+ {
+  "year": 2018,
+  "title": "Analysis and comparative study of flux weakening capability in fractional-slot concentrated windings",
+  "authors": "S. G. Min, B. Sarlioglu",
+  "venue": "IEEE Transactions on Energy Conversion, vol. 33, no. 3, pp. 1025-1035, Sep. 2018",
+  "links": {}
+ },
+ {
+  "year": 2018,
+  "title": "Advantages and characteristic analysis of slotless rotary PM machines in comparison with conventional laminated design using statistical technique",
+  "authors": "S. G. Min, B. Sarlioglu",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 4, no. 2, pp. 517-524, Jun. 2018",
+  "links": {}
+ },
+ {
+  "year": 2018,
+  "title": "Analytical modeling and optimization for electromagnetic performances of fractional-slot PM brushless machines",
+  "authors": "S. G. Min, G. Bramerdorfer,, B. Sarlioglu",
+  "venue": "IEEE Transactions on Industrial Electronics, vol. 65, no. 5, pp. 4017-4027, May 2018",
+  "links": {}
+ },
+ {
+  "year": 2018,
+  "title": "Analysis of overhang effects using conductor separation method in coreless-type PM linear machines",
+  "authors": "S. G. Min, D. Bobba,, B. Sarlioglu",
+  "venue": "IEEE Transactions on Magnetics, vol. 54, no. 4, Art. no. 9300304, Apr. 2018",
+  "links": {}
+ },
+ {
+  "year": 2018,
+  "title": "Modeling and investigation on electromagnetic noise in PM motors with single and double layer concentrated winding for EV and HEV application",
+  "authors": "S. G. Min, B. Sarlioglu",
+  "venue": "IEEE Transactions on Transportation Electrification, vol. 4, no. 1, pp. 292-302, Mar. 2018",
+  "links": {}
+ },
+ {
+  "year": 2018,
+  "title": "3-D performance analysis and multiobjective optimization of coreless-type PM linear synchronous motors",
+  "authors": "S. G. Min, B. Sarlioglu",
+  "venue": "IEEE Transactions on Industrial Electronics, vol. 65, no. 2, pp. 1855-1864, Feb. 2018",
+  "links": {}
+ },
+ {
+  "year": 2017,
+  "title": "Analytical calculation of back-EMF waveform for linear PM motors in slotted and slotless structures",
+  "authors": "S. G. Min, B. Sarlioglu",
+  "venue": "IEEE Transactions on Magnetics, vol. 53, no. 12, Art. no. 8112910, Dec. 2017",
+  "links": {}
+ }
+]

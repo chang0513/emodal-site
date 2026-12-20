@@ -1,0 +1,98 @@
+[
+ {
+  "group": "Mathematical Electromagnetic Analysis",
+  "items": [
+   {
+    "title": "Nonlinear Subdomain Model",
+    "images": [
+     "/assets/img/res01.png",
+     "/assets/img/res02.png"
+    ]
+   },
+   {
+    "title": "Subdomain Magnetic Equivalent Circuit Hybrid Model",
+    "images": [
+     "/assets/img/res03.png"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Numerical Electromagnetic Analysis",
+  "items": [
+   {
+    "title": "MATLAB-Based Automation of ANSYS MAXWELL Simulation",
+    "images": []
+   },
+   {
+    "title": "Multi-Physics Motor Optimization",
+    "images": []
+   },
+   {
+    "title": "Tangent-Direction Global Optimization",
+    "images": []
+   },
+   {
+    "title": "MATLAB-MAXWELL Optimization with Parallel Computing",
+    "images": []
+   },
+   {
+    "title": "Manufacturing-Constrained Fill Factor Evaluation Algorithm",
+    "images": []
+   }
+  ]
+ },
+ {
+  "group": "Mechanical Design",
+  "items": [
+   {
+    "title": "Planetary Gear-Based QDD Robotic Actuators",
+    "images": [
+     "/assets/img/res04.png"
+    ]
+   },
+   {
+    "title": "Gearless Axial-Flux DD Robotic Actuators",
+    "images": [
+     "/assets/img/res05.png"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Thermal Analysis",
+  "items": [
+   {
+    "title": "",
+    "images": [
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "group": "PWM Analysis and Modulation",
+  "items": [
+   {
+    "title": "",
+    "images": [
+     "/assets/img/res08.png",
+     "/assets/img/res09.png"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Drive and Control Systems",
+  "items": [
+   {
+    "title": "",
+    "images": [
+     "/assets/img/res10.png",
+     "/assets/img/res11.png"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,109 @@
+{
+ "professor": {
+  "name": "Seun Guy Min (민선기)",
+  "role": "Professor, Soongsil University",
+  "photo": "/assets/img/prof01.png",
+  "bio": [
+   "Seun Guy Min received the B.S. degree in electrical engineering from Iowa State University, Ames, IA, USA, in 2010, and the M.S. and Ph.D. degrees in electrical engineering from the University of Wisconsin, Madison, WI, USA, with the Wisconsin Electric Machines and Power Electronics Consortium (WEMPEC), in 2013 and 2019, respectively. From 2013 to 2016, he worked in the industry as a General Manager with the Electrical Machine Division of Research and Development, JUSTEK, Gyeonggi-do, South Korea. Since 2019, he has been an Assistant Professor with Soongsil University, Seoul, South Korea.",
+   "During the Ph.D. program, he published 10 transactions on IEEE journal papers as the first author, which records the most first-author IEEE transactions papers in WEMPEC ever since its creation in 1981 with 700+ graduate students.",
+   "His research interests include analysis, design, modeling, and optimization of electric machines, integrated electro-mechanical solutions for linear motion devices, predictive analytics and forecasting using machine/deep learning, and optimization data analysis based on robust evolutionary algorithms."
+  ]
+ },
+ "students": [
+  {
+   "group": "Graduate Students",
+   "members": [
+    {
+     "name": "Seong Uk Beak",
+     "photo": "/assets/img/stu01.jpg"
+    },
+    {
+     "name": "Jihoon Park",
+     "photo": "/assets/img/stu02.jpg"
+    },
+    {
+     "name": "Dong Hoo Min",
+     "photo": "/assets/img/stu03.jpg"
+    },
+    {
+     "name": "Jin Ho Kim",
+     "photo": "/assets/img/stu04.jpg"
+    },
+    {
+     "name": "Cheol Hee Bae",
+     "photo": "/assets/img/stu05.jpg"
+    },
+    {
+     "name": "Changgyu Lee",
+     "photo": "/assets/img/stu06.jpg"
+    },
+    {
+     "name": "Deail Kim",
+     "photo": "/assets/img/stu07.jpg"
+    },
+    {
+     "name": "Han Kyeol Lee",
+     "photo": "/assets/img/stu08.jpg"
+    },
+    {
+     "name": "Jihwan Seol",
+     "photo": "/assets/img/stu09.jpg"
+    },
+    {
+     "name": "Seong Bo Sim",
+     "photo": "/assets/img/stu10.jpg"
+    },
+    {
+     "name": "Hyeong Ju Do",
+     "photo": "/assets/img/stu11.jpg"
+    }
+   ]
+  },
+  {
+   "group": "BS/MS Students",
+   "members": [
+    {
+     "name": "Tae Jun Park",
+     "photo": "/assets/img/stu12.jpg"
+    },
+    {
+     "name": "Shin Eun Bum",
+     "photo": "/assets/img/stu13.jpg"
+    },
+    {
+     "name": "Shinae Kang",
+     "photo": "/assets/img/stu14.jpg"
+    },
+    {
+     "name": "Do Il Kwon",
+     "photo": "/assets/img/stu15.jpg"
+    },
+    {
+     "name": "Jihun Lee",
+     "photo": "/assets/img/stu16.jpg"
+    },
+    {
+     "name": "Youngseok Jeon",
+     "photo": "/assets/img/stu17.jpg"
+    }
+   ]
+  },
+  {
+   "group": "Undergraduate Students",
+   "members": [
+    {
+     "name": "Kyong Ho Jeong",
+     "photo": "/assets/img/stu18.jpg"
+    },
+    {
+     "name": "Ju Hyeong Lee",
+     "photo": "/assets/img/stu19.jpg"
+    },
+    {
+     "name": "Gyeong Jin Kim",
+     "photo": "/assets/img/stu20.jpg"
+    }
+   ]
+  }
+ ]
+}
