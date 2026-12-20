@@ -41,7 +41,7 @@ def layout(page, body, banner=None, title="", home=False, nav_on=None):
         per = {k: v for k, v in per.items() if v}
         ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [org, per]}, ensure_ascii=False) + "</script>"
     if banner:
-        b = (f'<h1 class="bt">{e(S["name"])}</h1><p class="bs">{e(S["tagline"])}</p>' if home
+        b = (f'<h1 class="bt">{e(S["name"])}</h1><p class="bs">{e(S["tagline"]).replace("&amp;", '<span class="amp">&amp;</span>')}</p>' if home
              else f'<h1 class="bt">{e(title)}</h1>')
         ban = f'<section class="banner{" home" if home else ""}" style="background-image:url({banner})"><div>{b}</div></section>'
     else:
