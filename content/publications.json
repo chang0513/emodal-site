@@ -4,6 +4,8 @@
   "subtitle": "",
   "note": "",
   "items": [
+   "S. U. Baek, D. Kim, J. H. Park, and S. G. Min, \"Nonlinear modeling of WFSMs using a distribution-based representative flux method,\" IEEE Access, doi: 10.1109/ACCESS.2026.3762781.",
+   "C. H. Bae, J. H. Kim, J. Choi, G. Choi, and S. G. Min, \"Analytical saturation-aware optimization of FSPM machines with kernel ridge regression for rover drives,\" IEEE Transactions on Aerospace and Electronic Systems, doi: 10.1109/TAES.2026.3759142.",
    "J. H. Kim, C. H. Bae, and S. G. Min, \"An enhanced analytical framework for flux-switching permanent magnet machines incorporating practical magnet geometry,\" IEEE Transactions on Magnetics, doi: 10.1109/TMAG.2026.3753833.",
    "D. Kim and S. G. Min, \"A reduced-sector subdomain and lumped-network hybrid model for saturation-aware analysis of SPMSMs in CMG gimbal systems,\" IEEE Transactions on Aerospace and Electronic Systems, doi: 10.1109/TAES.2026.3748912.",
    "S. B. Sim, J. H. Seol, H. K. Lee, D. Kim, and S. G. Min, \"Analytical modeling of vernier permanent magnet synchronous machines with multiple irregular geometries,\" IEEE Transactions on Magnetics, doi: 10.1109/TMAG.2026.3746844.",
@@ -49,6 +51,7 @@
   "subtitle": "(Full-Length Papers, 8+ Pages)",
   "note": "Only sole first-author or sole corresponding-author publications are included.",
   "items": [
+   "C. H. Bae, J. H. Kim, J. Choi, G. Choi, and S. G. Min, \"Analytical saturation-aware optimization of FSPM machines with kernel ridge regression for rover drives,\" IEEE Transactions on Aerospace and Electronic Systems, doi: 10.1109/TAES.2026.3759142.",
    "J. H. Kim, C. H. Bae, and S. G. Min, \"An enhanced analytical framework for flux-switching permanent magnet machines incorporating practical magnet geometry,\" IEEE Transactions on Magnetics, doi: 10.1109/TMAG.2026.3753833.",
    "D. Kim and S. G. Min, \"A reduced-sector subdomain and lumped-network hybrid model for saturation-aware analysis of SPMSMs in CMG gimbal systems,\" IEEE Transactions on Aerospace and Electronic Systems, doi: 10.1109/TAES.2026.3748912.",
    "S. B. Sim, J. H. Seol, H. K. Lee, D. Kim, and S. G. Min, \"Analytical modeling of vernier permanent magnet synchronous machines with multiple irregular geometries,\" IEEE Transactions on Magnetics, doi: 10.1109/TMAG.2026.3746844.",

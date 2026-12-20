@@ -18,6 +18,13 @@ Cloudflare Pages에 올리는 정적 사이트. 현재 빌드는 Python 표준 �
    - 새 논문 추가 시: 항상 1번에 추가하고, IEEE Transactions이면서 민 교수가 제1저자 또는 교신저자이면 2번에도 같은 문장으로 추가. 두 목록의 순서와 문장은 항상 일치시킬 것
 5. 디자인은 기존 Google Sites(EMODAL)를 그대로 재현한 것. 폰트(Bitter/Montserrat/Playfair/Open Sans)는 Google Fonts 사용. 외부 라이브러리·CDN·JS는 필요하면 자유롭게 써도 된다(사용자 허락). 다만 기존 디자인을 해치지 않게 하고, npm 패키지를 쓰면 빌드 방식(Cloudflare 빌드 명령)도 함께 바꾼다
 6. research.json의 videos는 YouTube 영상 ID 목록
+7. **새 논문 추가 요청 (IEEE Xplore 인용문을 붙여넣어 줌)** — 기존 양식으로 변환해서 publications.json에 추가:
+   - 형식: `저자들, "제목," 학술지명, doi: 10.xxxx/....` (vol/no/pp가 있으면 `vol. 13, pp. 1-10, 2025.` 형태로 기존 항목 참고)
+   - 붙여넣은 글의 `in ` (예: `in IEEE Access`)과 `keywords: {...}` 줄은 삭제
+   - 저자 마지막 앞에 `and` (예: `A, B, C, and S. G. Min`, 2명이면 `A and S. G. Min`)
+   - 제목은 문장형(첫 글자만 대문자, 약어·고유명사 대문자 유지). 붙여넣은 Title Case를 그대로 쓰지 말 것
+   - 위치: 맨 위(최신순, DOI 번호가 클수록 최신). 항상 International Journal에 추가하고, IEEE Transactions이면서 민 교수가 제1저자/교신저자(보통 마지막 저자)이면 Transactions 섹션에도 같은 문장으로 추가
+   - 추가 후 `python build.py`로 두 섹션 개수와 순서를 확인하고 push
 
 ## 배포
 `python build.py` 후 `dist/`를 Cloudflare Pages에 배포. 자세한 건 README.md.
