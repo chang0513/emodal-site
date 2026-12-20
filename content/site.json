@@ -3,7 +3,7 @@
  "name_full": "Electric Machines & Optimization Data Analysis Lab",
  "tagline": "Electric Machines & Optimization Data Analysis Lab",
  "intro": "Our research interests include electric machines, robotic actuators, precision electro-mechanical systems, and next-generation energy conversion technologies. EMODAL provides students with opportunities to develop strong theoretical understanding and practical engineering skills through research-oriented projects and hands-on experience.",
- "logo": "/assets/img/home01.png",
+ "logo": "/assets/img/ssulogo.png",
  "domain": "https://nyang.download",
  "email": "sgmin19@ssu.ac.kr",
  "address": "Hyungnam Engineering Building, Room 1003, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul, Republic of Korea (06978)",
@@ -53,5 +53,32 @@
    "publications",
    "Publications"
   ]
- ]
+ ],
+ "banners": {
+  "home": "/assets/img/banner_home.png",
+  "professor": "/assets/img/banner_professor.png",
+  "students": "/assets/img/banner_students.png",
+  "research": "/assets/img/banner_research.png",
+  "projects": "/assets/img/banner_projects.png",
+  "publications": "/assets/img/banner_publications.png"
+ },
+ "triangle": "/assets/img/triangle.png",
+ "slides": [
+  "/assets/img/proj01.jpg",
+  "/assets/img/proj02.jpg",
+  "/assets/img/proj03.jpg",
+  "/assets/img/proj04.png"
+ ],
+ "subnav": {
+  "people": [
+   [
+    "people/professor",
+    "Professor"
+   ],
+   [
+    "people/students",
+    "Students"
+   ]
+  ]
+ }
 }

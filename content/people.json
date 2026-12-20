@@ -2,7 +2,7 @@
  "professor": {
   "name": "Seun Guy Min (민선기)",
   "role": "Professor, Soongsil University",
-  "photo": "/assets/img/prof01.png",
+  "photo": "/assets/img/professor.png",
   "bio": [
    "Seun Guy Min received the B.S. degree in electrical engineering from Iowa State University, Ames, IA, USA, in 2010, and the M.S. and Ph.D. degrees in electrical engineering from the University of Wisconsin, Madison, WI, USA, with the Wisconsin Electric Machines and Power Electronics Consortium (WEMPEC), in 2013 and 2019, respectively. From 2013 to 2016, he worked in the industry as a General Manager with the Electrical Machine Division of Research and Development, JUSTEK, Gyeonggi-do, South Korea. Since 2019, he has been an Assistant Professor with Soongsil University, Seoul, South Korea.",
    "During the Ph.D. program, he published 10 transactions on IEEE journal papers as the first author, which records the most first-author IEEE transactions papers in WEMPEC ever since its creation in 1981 with 700+ graduate students.",
@@ -14,47 +14,58 @@
    "group": "Graduate Students",
    "members": [
     {
-     "name": "Seong Uk Beak",
+     "name": "Jihoon Park",
+     "name_kr": "박지훈",
      "photo": "/assets/img/stu01.jpg"
     },
     {
-     "name": "Jihoon Park",
+     "name": "Dong Hoo Min",
+     "name_kr": "민동후",
      "photo": "/assets/img/stu02.jpg"
     },
     {
-     "name": "Dong Hoo Min",
+     "name": "Jin Ho Kim",
+     "name_kr": "김진호",
      "photo": "/assets/img/stu03.jpg"
     },
     {
-     "name": "Jin Ho Kim",
+     "name": "Cheol Hee Bae",
+     "name_kr": "배철희",
      "photo": "/assets/img/stu04.jpg"
     },
     {
-     "name": "Cheol Hee Bae",
+     "name": "Changgyu Lee",
+     "name_kr": "이창규",
      "photo": "/assets/img/stu05.jpg"
     },
     {
-     "name": "Changgyu Lee",
+     "name": "Deail Kim",
+     "name_kr": "김대일",
      "photo": "/assets/img/stu06.jpg"
     },
     {
-     "name": "Deail Kim",
+     "name": "Han Kyeol Lee",
+     "name_kr": "이한결",
      "photo": "/assets/img/stu07.jpg"
     },
     {
-     "name": "Han Kyeol Lee",
+     "name": "Jihwan Seol",
+     "name_kr": "설지환",
      "photo": "/assets/img/stu08.jpg"
     },
     {
-     "name": "Jihwan Seol",
+     "name": "Seong Bo Sim",
+     "name_kr": "심성보",
      "photo": "/assets/img/stu09.jpg"
     },
     {
-     "name": "Seong Bo Sim",
+     "name": "Hyeong Ju Do",
+     "name_kr": "도형주",
      "photo": "/assets/img/stu10.jpg"
     },
     {
-     "name": "Hyeong Ju Do",
+     "name": "Seong Uk Beak",
+     "name_kr": "백성욱",
      "photo": "/assets/img/stu11.jpg"
     }
    ]
@@ -64,26 +75,32 @@
    "members": [
     {
      "name": "Tae Jun Park",
+     "name_kr": "박태준",
      "photo": "/assets/img/stu12.jpg"
     },
     {
      "name": "Shin Eun Bum",
+     "name_kr": "신은범",
      "photo": "/assets/img/stu13.jpg"
     },
     {
      "name": "Shinae Kang",
+     "name_kr": "강신애",
      "photo": "/assets/img/stu14.jpg"
     },
     {
      "name": "Do Il Kwon",
+     "name_kr": "권도일",
      "photo": "/assets/img/stu15.jpg"
     },
     {
      "name": "Jihun Lee",
+     "name_kr": "이지훈",
      "photo": "/assets/img/stu16.jpg"
     },
     {
      "name": "Youngseok Jeon",
+     "name_kr": "전영석",
      "photo": "/assets/img/stu17.jpg"
     }
    ]
@@ -93,14 +110,17 @@
    "members": [
     {
      "name": "Kyong Ho Jeong",
+     "name_kr": "정경호",
      "photo": "/assets/img/stu18.jpg"
     },
     {
      "name": "Ju Hyeong Lee",
+     "name_kr": "이주형",
      "photo": "/assets/img/stu19.jpg"
     },
     {
      "name": "Gyeong Jin Kim",
+     "name_kr": "김경진",
      "photo": "/assets/img/stu20.jpg"
     }
    ]

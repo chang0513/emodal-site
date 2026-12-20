@@ -1,5 +1,5 @@
-"""content/*.json -> dist/*.html. 표준 라이브러리만 사용. 실행: python build.py"""
-import json, shutil, html
+﻿"""content/*.json -> dist/*.html. 표준 라이브러리만 사용. 실행: python build.py"""
+import json, shutil, html, re
 from pathlib import Path
 
 R = Path(__file__).parent
@@ -7,79 +7,110 @@ C, D = R / "content", R / "dist"
 load = lambda n: json.loads((C / f"{n}.json").read_text(encoding="utf-8"))
 e = html.escape
 S = load("site")
+FONTS = ("https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&family=Montserrat:wght@400;700"
+         "&family=Open+Sans:wght@700&family=Playfair+Display:wght@400;700&display=swap")
 
 def url(k): return "/" if k == "index" else f"/{k}/"
 
-def layout(page, title, body, desc=""):
-    nav = "".join(f'<a href="{url(k)}"{" class=on" if k==page else ""}>{e(l)}</a>' for k, l in S["nav"])
-    t = S["name"] if page == "index" else f'{title} · {S["name"]}'
+def layout(page, body, banner=None, title="", home=False, nav_on=None):
+    nav_on = nav_on or page
+    items = ""
+    for k, l in S["nav"]:
+        sub = S["subnav"].get(k)
+        on = ' class="on"' if (k == nav_on or (sub and nav_on.startswith(k + "/"))) else ""
+        if sub:
+            dd = "".join(f'<a href="{url(sk)}">{e(sl)}</a>' for sk, sl in sub)
+            items += f'<div class="dd"><a href="{url(sub[0][0])}"{on}>{e(l)} <small>▾</small></a><div class="ddm">{dd}</div></div>'
+        else:
+            items += f'<a href="{url(k)}"{on}>{e(l)}</a>'
+    t = S["name"] if home else f'{S["name"]} - {title}'
+    if banner:
+        b = (f'<h1 class="bt">{e(S["name"])}</h1><p class="bs">{e(S["tagline"])}</p>' if home
+             else f'<h1 class="bt">{e(title)}</h1>')
+        ban = f'<section class="banner{" home" if home else ""}" style="background-image:url({banner})"><div>{b}</div></section>'
+    else:
+        ban = ""
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(t)}</title><meta name="description" content="{e(desc or S["intro"][:150])}">
+<title>{e(t)}</title><meta name="description" content="{e(S["intro"][:150])}">
 <link rel="canonical" href="{S["domain"]}{url(page)}"><meta property="og:title" content="{e(t)}">
-<link rel="stylesheet" href="/assets/style.css"></head><body>
-<header><div class="wrap"><a class="brand" href="/">{e(S["name"])}</a><nav>{nav}</nav></div></header>
-<main><div class="wrap">{body}</div></main>
-<footer><div class="wrap">{e(S["name_full"])}<br>{e(S["address"])}<br><a href="mailto:{e(S["email"])}">{e(S["email"])}</a></div></footer>
-</body></html>'''
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{FONTS}"><link rel="stylesheet" href="/assets/style.css"></head><body>
+<header><a class="brand" href="/"><img src="{e(S["logo"])}" alt="SSU"><span>{e(S["name"])}</span></a><nav>{items}</nav></header>
+{ban}<main>{body}</main></body></html>'''
 
 def write(page, h):
     out = D / ("index.html" if page == "index" else f"{page}/index.html")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(h, encoding="utf-8")
 
-def imgs(lst, cls="gal"):
-    lst = [i for i in lst if i]
-    return f'<div class="{cls}">' + "".join(f'<img loading="lazy" src="{e(i)}" alt="">' for i in lst) + "</div>" if lst else ""
+def band(txt, cls=""): return f'<div class="band {cls}"><div class="in">{txt}</div></div>'
+def imgs(lst): return "".join(f'<img loading="lazy" src="{e(i)}" alt="">' for i in lst)
+def video(v): return f'<div class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/{e(v)}" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="video"></iframe></div>'
 
 def build():
     if D.exists(): shutil.rmtree(D)
     D.mkdir()
     shutil.copytree(R / "assets", D / "assets")
     people, research, projects, pubs = load("people"), load("research"), load("projects"), load("publications")
+    B = S["banners"]
+    mail = f'<a href="mailto:{e(S["email"])}">{e(S["email"])}</a>'
 
-    logo = f'<img class="logo" src="{e(S["logo"])}" alt="{e(S["name"])}">' if S.get("logo") else ""
-    pillars = "".join(f'<div class="card"><h3>{e(p["title"])}</h3>' + "".join(f"<p>{e(x)}</p>" for x in p["text"]) + "</div>" for p in S["pillars"])
-    write("index", layout("index", "", f'''<div class="hero">{logo}<div><h1>{e(S["name"])}</h1><p class="sub">{e(S["tagline"])}</p>
-<p class="lead">{e(S["intro"])}</p><p>{e(S["recruiting"])}</p></div></div>
-<div class="grid">{pillars}</div>
-<h2>Contact ({e(S["contact_name"])})</h2><p>Email: <a href="mailto:{e(S["email"])}">{e(S["email"])}</a><br>Office: {e(S["address"])}</p>'''))
+    # Home
+    li = "".join(f'<li>{e(p["title"])}<ul>' + "".join(f"<li>{e(x)}</li>" for x in p["text"]) + "</ul></li>" for p in S["pillars"])
+    slides = "".join(f'<img class="sl{" on" if i==0 else ""}" src="{e(s)}" alt="">' for i, s in enumerate(S["slides"]))
+    dots = "".join(f'<i class="{"on" if i==0 else ""}"></i>' for i in range(len(S["slides"])))
+    write("index", layout("index", f'''<div class="wrap"><div class="h1w"><h1 class="hh">{e(S["name"])}</h1></div>
+<p class="just">{e(S["intro"])} {e(S["recruiting"].split(" at ")[0])} at {mail}</p>
+<div class="two"><div class="tri"><img src="{e(S["triangle"])}" alt="Technology Theory Training"></div><ul class="sq just">{li}</ul></div></div>
+<div class="dark"><div class="wrap"><div class="slides">{slides}</div><div class="dots">{dots}</div>
+<h3 class="ct">Contact <small>({e(S["contact_name"])})</small></h3>
+<ul class="sq"><li>Email: {mail}</li><li>Office: {e(S["address"])}</li></ul></div></div>
+<script>(function(){{var s=document.querySelectorAll('.sl'),d=document.querySelectorAll('.dots i'),n=0;
+function go(i){{s[n].classList.remove('on');d[n].classList.remove('on');n=(i+s.length)%s.length;s[n].classList.add('on');d[n].classList.add('on')}}
+d.forEach(function(x,i){{x.onclick=function(){{go(i)}}}});setInterval(function(){{go(n+1)}},4500)}})()</script>''',
+        banner=B["home"], home=True))
 
+    # People
     pr = people["professor"]
-    ph = f'<img class="prof" src="{e(pr["photo"])}" alt="{e(pr["name"])}">' if pr["photo"] else ""
-    body = f'<h1>People</h1><h2>Professor</h2><div class="profbox">{ph}<div><h3>{e(pr["name"])}</h3>' + "".join(f"<p>{e(x)}</p>" for x in pr["bio"]) + "</div></div>"
-    body += "<h2>Students</h2>"
+    write("people/professor", layout("people/professor", f'''<div class="wrap prof"><img src="{e(pr["photo"])}" alt="{e(pr["name"])}">
+<div><div class="h1w"><h1 class="pn">{e(pr["name"])}</h1></div>{"".join(f'<p class="bio">{e(x)}</p>' for x in pr["bio"])}</div></div>''',
+        banner=B["professor"], title="Professor"))
+    body = ""
     for g in people["students"]:
-        body += f'<h3 class="gh">{e(g["group"])}</h3><div class="grid sm">'
-        for m in g["members"]:
-            im = f'<img src="{e(m["photo"])}" alt="{e(m["name"])}" loading="lazy">' if m["photo"] else '<div class="ph"></div>'
-            body += f'<div class="card person">{im}<b>{e(m["name"])}</b></div>'
-        body += "</div>"
-    write("people", layout("people", "People", body))
+        body += band(e(g["group"]), "left") + '<div class="wrap stu">' + "".join(
+            f'<div class="sm"><img loading="lazy" src="{e(m["photo"])}" alt="{e(m["name"])}"><div><b>{e(m["name"])}</b><br>({e(m["name_kr"])})</div></div>'
+            for m in g["members"]) + "</div>"
+    write("people/students", layout("people/students", body, banner=B["students"], title="Students"))
+    write("people", f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/people/professor/"><link rel="canonical" href="{S["domain"]}/people/professor/">')
 
-    body = "<h1>Research</h1>"
+    # Research
+    body = '<div class="wrap"><h2 class="ri">Research Interests</h2></div>'
     for g in research:
-        body += f'<h2>{e(g["group"])}</h2>'
+        body += band(e(g["group"]), "blue") + f'<div class="wrap rg c{g["cols"]}">'
         for it in g["items"]:
-            if it["title"]: body += f'<h3>{e(it["title"])}</h3>'
-            body += imgs(it["images"])
-    write("research", layout("research", "Research", body))
+            body += '<div class="ri-it">' + (f'<h4>{e(it["title"])}</h4>' if it.get("title") else "")
+            if it.get("videos"): body += f'<div class="vids n{len(it["videos"])}">' + "".join(video(v) for v in it["videos"]) + "</div>"
+            if it.get("images"): body += '<div class="stack">' + imgs(it["images"]) + "</div>"
+            body += "</div>"
+        body += "</div><hr class='sep'>"
+    write("research", layout("research", body, banner=B["research"], title="Research"))
 
-    body = "<h1>Projects</h1>" + "".join(f'<h2>{e(g["group"])}</h2>{imgs(g["images"])}' for g in projects)
-    write("projects", layout("projects", "Projects", body))
+    # Projects
+    body = "".join(band(e(g["group"]), "mid") + f'<div class="wrap pg c{g["cols"]}">{imgs(g["images"])}</div>' for g in projects)
+    write("projects", layout("projects", body, banner=B["projects"], title="Projects"))
 
-    body = "<h1>Publications</h1><h2>International Journal</h2>"
-    for y in sorted({p["year"] for p in pubs}, reverse=True):
-        body += f'<h3 class="gh">{y}</h3>'
-        for p in (p for p in pubs if p["year"] == y):
-            links = " ".join(f'<a href="{e(u)}">[{e(k)}]</a>' for k, u in p.get("links", {}).items() if u)
-            body += f'<div class="pub"><b>{e(p["title"])}</b><span class="muted">{e(p["authors"])}</span><br><i>{e(p["venue"])}</i> {links}</div>'
-    write("publications", layout("publications", "Publications", body))
+    # Publications
+    def fmt(t):
+        t = e(t).replace("S. G. Min", "<b>S. G. Min</b>")
+        return t
+    body = band('<ul class="sq"><li class="red">International Journal</li></ul>', "grey") + '<div class="wrap"><ul class="sq pubs just">' + "".join(f"<li>{fmt(p)}</li>" for p in pubs) + "</ul></div>"
+    write("publications", layout("publications", body, banner=B["publications"], title="Publications"))
 
     (D / "robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {S["domain"]}/sitemap.xml\n')
-    urls = "".join(f'<url><loc>{S["domain"]}{url(k)}</loc></url>' for k, _ in S["nav"])
-    (D / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
-    (D / "404.html").write_text(layout("404", "Not found", "<h1>404</h1><p>페이지를 찾을 수 없습니다. <a href='/'>홈으로</a></p>"), encoding="utf-8")
+    ks = ["index", "people/professor", "people/students", "research", "projects", "publications"]
+    (D / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f'<url><loc>{S["domain"]}{url(k)}</loc></url>' for k in ks) + "</urlset>")
+    (D / "404.html").write_text(layout("404", "<div class='wrap'><h1 class='hh'>404</h1><p>페이지를 찾을 수 없습니다. <a href='/'>홈으로</a></p></div>", title="Not found"), encoding="utf-8")
     print("built:", D)
 
 build()
