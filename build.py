@@ -118,9 +118,13 @@ d.forEach(function(x,i){{x.onclick=function(){{go(i)}}}});setInterval(function()
 
     # Publications
     def fmt(t):
-        t = e(t).replace("S. G. Min", "<b>S. G. Min</b>")
-        return t
-    body = band('<ul class="sq"><li class="red">International Journal</li></ul>', "grey") + '<div class="wrap"><ul class="sq pubs just">' + "".join(f"<li>{fmt(p)}</li>" for p in pubs) + "</ul></div>"
+        return e(t).replace("S. G. Min", "<b>S. G. Min</b>")
+    body = ""
+    for k, sec in enumerate(pubs):
+        head = f'<span class="red">{e(sec["title"])}</span>' + (f' <span class="dk">{e(sec["subtitle"])}</span>' if sec.get("subtitle") else "")
+        note = f'<div class="pnote">{e(sec["note"])}</div>' if sec.get("note") else ""
+        body += band(f'<ul class="sq"><li>{head}{note}</li></ul>', "grey")
+        body += '<div class="wrap"><ul class="sq pubs just">' + "".join(f"<li>{fmt(p)}</li>" for p in sec["items"]) + "</ul></div>"
     write("publications", layout("publications", body, banner=B["publications"], title="Publications"))
 
     (D / "robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {S["domain"]}/sitemap.xml\n')
