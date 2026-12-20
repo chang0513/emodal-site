@@ -1,6 +1,6 @@
 ﻿# 연구실 홈페이지 — AI 작업 규칙
 
-Cloudflare Pages에 올리는 정적 사이트. 빌드 도구는 Python 표준 라이브러리뿐(npm/프레임워크 없음).
+Cloudflare Pages에 올리는 정적 사이트. 현재 빌드는 Python 표준 라이브러리만 사용(npm/프레임워크 없음). 필요하면 외부 라이브러리를 도입해도 된다.
 
 ## 구조
 - `content/*.json` — **모든 내용은 여기서만 수정**. site(이름·연락처·메뉴·홈 3축 문구), people(교수·학생), research, projects, publications
@@ -12,8 +12,8 @@ Cloudflare Pages에 올리는 정적 사이트. 빌드 도구는 Python 표준 �
 1. 내용 변경 → 해당 JSON 수정 → `python build.py` → `dist/` 확인
 2. 새 페이지 → `content/`에 JSON 추가, `build.py`에 write() 블록 추가, `site.json`의 nav에 등록
 3. 사진은 `assets/img/`에 넣고 people.json의 photo에 `/assets/img/파일명`
-4. 논문은 year 필드로 자동 그룹화
-5. 디자인은 기존 Google Sites(EMODAL)를 그대로 재현한 것. 폰트(Bitter/Montserrat/Playfair/Open Sans)는 Google Fonts 사용. 그 외 라이브러리·JS는 추가하지 않는다
+4. publications.json은 인용문 문자열 목록(최신순). 새 논문은 맨 위에 추가하고 `S. G. Min`은 자동으로 굵게 표시됨
+5. 디자인은 기존 Google Sites(EMODAL)를 그대로 재현한 것. 폰트(Bitter/Montserrat/Playfair/Open Sans)는 Google Fonts 사용. 외부 라이브러리·CDN·JS는 필요하면 자유롭게 써도 된다(사용자 허락). 다만 기존 디자인을 해치지 않게 하고, npm 패키지를 쓰면 빌드 방식(Cloudflare 빌드 명령)도 함께 바꾼다
 6. research.json의 videos는 YouTube 영상 ID 목록
 
 ## 배포
