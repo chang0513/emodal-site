@@ -107,5 +107,8 @@
    "desc": "민선기 교수(S. G. Min)와 EMODAL의 IEEE Transactions 등 국제 학술지 논문 목록."
   }
  },
- "people_photo": "/assets/img/professor.png"
+ "people_photo": "/assets/img/professor.png",
+ "banner_pos": {
+  "people/students": "bottom center"
+ }
 }

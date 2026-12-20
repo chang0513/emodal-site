@@ -43,7 +43,8 @@ def layout(page, body, banner=None, title="", home=False, nav_on=None):
     if banner:
         b = (f'<h1 class="bt">{e(S["name"])}</h1><p class="bs">{e(S["tagline"]).replace("&amp;", '<span class="amp">&amp;</span>')}</p>' if home
              else f'<h1 class="bt">{e(title)}</h1>')
-        ban = f'<section class="banner{" home" if home else ""}" style="background-image:url({banner})"><div>{b}</div></section>'
+        pos = ";background-position:" + S.get("banner_pos", {}).get(page, "") if S.get("banner_pos", {}).get(page) else ""
+        ban = f'<section class="banner{" home" if home else ""}" style="background-image:url({banner}){pos}"><div>{b}</div></section>'
     else:
         ban = ""
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8">
@@ -118,14 +119,17 @@ d.forEach(function(x,i){{x.onclick=function(){{go(i)}}}});setInterval(function()
     write("projects", layout("projects", body, banner=B["projects"], title="Projects"))
 
     # Publications
-    def fmt(t):
-        return e(t).replace("S. G. Min", "<b>S. G. Min</b>")
+    def fmt(t, purple=False):
+        if purple:  # 원본: IEEE Transactions 섹션은 학술지명을 보라색 볼드로 표기
+            t = re.sub(r'(," )(.+?)(, (?:doi:|vol\.))', lambda m: m.group(1) + "\x01" + m.group(2) + "\x02" + m.group(3), t, count=1)
+        h = e(t).replace("S. G. Min", "<b>S. G. Min</b>")
+        return h.replace("\x01", '<b class="jn">').replace("\x02", "</b>")
     body = ""
     for k, sec in enumerate(pubs):
         head = f'<span class="red">{e(sec["title"])}</span>' + (f' <span class="dk">{e(sec["subtitle"])}</span>' if sec.get("subtitle") else "")
         note = f'<div class="pnote">{e(sec["note"])}</div>' if sec.get("note") else ""
         body += band(f'<ul class="sq"><li>{head}{note}</li></ul>', "grey")
-        body += '<div class="wrap"><ul class="sq pubs just">' + "".join(f"<li>{fmt(p)}</li>" for p in sec["items"]) + "</ul></div>"
+        body += '<div class="wrap"><ul class="sq pubs just">' + "".join(f"<li>{fmt(p, k == 1)}</li>" for p in sec["items"]) + "</ul></div>"
     write("publications", layout("publications", body, banner=B["publications"], title="Publications"))
 
     (D / "robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {S["domain"]}/sitemap.xml\n')
