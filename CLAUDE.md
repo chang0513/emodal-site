@@ -16,7 +16,7 @@ Cloudflare Pages에 올리는 정적 사이트. 현재 빌드는 Python 표준 �
    - 1번 "International Journal": **전체 논문**(IEEE Transactions + IEEE Access + JESTPE 등 모두)
    - 2번 "IEEE Transactions (Full-Length Papers, 8+ Pages)": 1번 중 **IEEE Transactions 논문만 다시 모아 보여주는 부분집합**. **민선기 교수가 제1저자이거나 교신저자인 논문만** 들어감(사용자 확인). 현재 1번의 Transactions 31편 중 28편이며, 민 교수가 중간 저자인 3편은 제외. (화면에 쓰는 설명 문구는 교수님 메일 원문 "Only sole first-author or sole corresponding-author publications are included."를 그대로 사용 중)
    - 새 논문 추가 시: 항상 1번에 추가하고, IEEE Transactions이면서 민 교수가 제1저자 또는 교신저자이면 2번에도 같은 문장으로 추가. 두 목록의 순서와 문장은 항상 일치시킬 것
-5. 디자인은 기존 Google Sites(EMODAL)를 그대로 재현한 것. 폰트(Bitter/Montserrat/Playfair/Open Sans)는 Google Fonts 사용. 외부 라이브러리·CDN·JS는 필요하면 자유롭게 써도 된다(사용자 허락). 다만 기존 디자인을 해치지 않게 하고, npm 패키지를 쓰면 빌드 방식(Cloudflare 빌드 명령)도 함께 바꾼다
+5. 디자인은 기존 Google Sites(EMODAL)를 그대로 재현한 것. 폰트(Bitter/Montserrat/Playfair/Open Sans)는 Google Fonts 사용. 단 **원본 폰트를 고집할 필요는 없음(사용자 확인)** — 보기 나쁘거나 문제가 생기면 다른 폰트로 바꿔도 된다(예: Playfair 굵은체의 `&`가 장식체로 나와 `.amp`로 임시 대체한 상태). 외부 라이브러리·CDN·JS는 필요하면 자유롭게 써도 된다(사용자 허락). 다만 기존 디자인을 해치지 않게 하고, npm 패키지를 쓰면 빌드 방식(Cloudflare 빌드 명령)도 함께 바꾼다
 6. research.json의 videos는 YouTube 영상 ID 목록
 7. **새 논문 추가 요청 (IEEE Xplore 인용문을 붙여넣어 줌)** — 기존 양식으로 변환해서 publications.json에 추가:
    - 형식: `저자들, "제목," 학술지명, doi: 10.xxxx/....` (vol/no/pp가 있으면 `vol. 13, pp. 1-10, 2025.` 형태로 기존 항목 참고)
