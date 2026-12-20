@@ -1,4 +1,4 @@
-html{color-scheme:light dark}
+html{color-scheme:light only}
 ﻿*{box-sizing:border-box}
 body{margin:0;font:17px/1.75 Bitter,"Noto Sans KR","Malgun Gothic",sans-serif;color:#212121;background:#fff}
 a{color:#212121}img{max-width:100%}
@@ -86,9 +86,3 @@ ul.pubs li{margin:0 0 40px}
 .band.grey{padding:26px 0 30px}
 .amp{font-family:inherit;font-weight:inherit}
 
-@media(prefers-color-scheme:dark){
-body{color:#e6e6e6;background:#141414}a{color:#e6e6e6}
-.hh{color:#fff}.h1w{border-color:#2c2c2c}.band{background:#1f1f1f}.band.mid .in{color:#fff}
-.band.left .in{color:#cfe3f5}.band.blue .in{color:#9db8ee}.pn{color:#5cc0f0}.ct{border-top-color:#5cc0f0}
-.red{color:#ff5a5a}.jn{color:#c995f0}.dk{color:#e6e6e6}.pnote{color:#a8a8a8}hr.sep{border-top-color:#333}
-}

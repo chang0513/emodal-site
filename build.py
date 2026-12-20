@@ -49,7 +49,7 @@ def layout(page, body, banner=None, title="", home=False, nav_on=None):
         ban = ""
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="only light">
 <title>{e(t)}</title><meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{S["domain"]}{url(page)}"><meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:image" content="{e(img)}"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{ld}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
