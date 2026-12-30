@@ -30,7 +30,7 @@ Cloudflare Pages에 올리는 정적 사이트. 현재 빌드는 Python 표준 �
 `python build.py` 후 `dist/`를 Cloudflare Pages에 배포. 자세한 건 README.md.
 
 ## 출처
-https://sites.google.com/view/emodal (구 Google Sites)에서 복사한 내용. 도메인: nyang.download
+https://sites.google.com/view/emodal (구 Google Sites)에서 복사한 내용. 도메인: emodal.kr (2026-12-30 nyang.download에서 변경)
 
 ## 향후 계획: 홈페이지 전면 개편 (참고용, 지금 진행하지 않음)
 민선기 교수님이 2026-12-20 메일(제목 "홈페이지 Publication 파트 수정")에 남긴 P.S. 내용:
