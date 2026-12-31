@@ -43,7 +43,7 @@ def layout(page, body, banner=None, title="", home=False, nav_on=None):
         site = {"@type": "WebSite", "name": "EMODAL", "alternateName": S["name_kr"], "url": S["domain"] + "/", "inLanguage": "ko-KR"}
         ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [site, org, per]}, ensure_ascii=False) + "</script>"
     if banner:
-        b = (f'<h1 class="bt">{e(S["name"])}</h1><p class="bs">{e(S["tagline"]).replace("&amp;", '<span class="amp">&amp;</span>')}</p><p class="bk">{e(S["name_kr"])}</p>' if home
+        b = (f'<h1 class="bt">{e(S["name"])}</h1><p class="bs">{e(S["tagline"]).replace("&amp;", '<span class="amp">&amp;</span>')}</p>' if home
              else f'<h1 class="bt">{e(title)}</h1>')
         pos = ";background-position:" + S.get("banner_pos", {}).get(page, "") if S.get("banner_pos", {}).get(page) else ""
         ban = f'<section class="banner{" home" if home else ""}" style="background-image:url({banner}){pos}"><div>{b}</div></section>'
@@ -94,7 +94,7 @@ d.forEach(function(x,i){{x.onclick=function(){{go(i)}}}});setInterval(function()
     # People
     pr = people["professor"]
     write("people/professor", layout("people/professor", f'''<div class="wrap prof"><img src="{e(pr["photo"])}" alt="{e(pr["name"])}">
-<div><div class="h1w"><h1 class="pn">{e(pr["name"])}</h1></div>{f'<p class="pk">{e(pr["role_kr"])}</p>' if pr.get("role_kr") else ""}{"".join(f'<p class="bio">{e(x)}</p>' for x in pr["bio"])}</div></div>''',
+<div><div class="h1w"><h1 class="pn">{e(pr["name"])}</h1></div>{"".join(f'<p class="bio">{e(x)}</p>' for x in pr["bio"])}</div></div>''',
         banner=B["professor"], title="Professor"))
     body = ""
     for g in people["students"]:
