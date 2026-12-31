@@ -30,7 +30,7 @@ Cloudflare Pages에 올리는 정적 사이트. 현재 빌드는 Python 표준 �
 `python build.py` 후 `dist/`를 Cloudflare Pages에 배포. 자세한 건 README.md.
 
 ## 출처
-https://sites.google.com/view/emodal (구 Google Sites)에서 복사한 내용. 도메인: emodal.kr (2026-12-30 nyang.download에서 변경)
+https://sites.google.com/view/emodal (구 Google Sites)에서 복사한 내용. 도메인: emodal.kr (가비아 등록, 네임서버는 Cloudflare. 2026-12-31 연결. 예전 nyang.download는 사이트와 완전히 분리함 — 리디렉션 없음)
 
 ## 향후 계획: 홈페이지 전면 개편 (참고용, 지금 진행하지 않음)
 민선기 교수님이 2026-12-20 메일(제목 "홈페이지 Publication 파트 수정")에 남긴 P.S. 내용:
@@ -41,6 +41,6 @@ https://sites.google.com/view/emodal (구 Google Sites)에서 복사한 내용. 
 
 개편 때 고려할 것:
 - 현재 사이트는 원본 Google Sites를 그대로 재현한 상태라 디자인 변경은 `assets/style.css`와 `build.py`의 레이아웃 부분만 손보면 되고, 내용은 `content/*.json`이라 그대로 재사용 가능.
-- 도메인을 정식 연구실 도메인으로 교체할 예정(site.json의 `domain` 변경 + 기존 도메인은 301 리디렉션 + Search Console 주소 변경).
+- 도메인은 2026-12-31 emodal.kr로 이미 교체 완료(Search Console에 emodal.kr 등록·사이트맵 제출 필요).
 - 개편 후에도 SEO 설정(제목·설명·JSON-LD, 사이트맵)과 논문 두 섹션 구조는 유지할 것.
 
