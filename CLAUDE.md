@@ -41,6 +41,6 @@ https://sites.google.com/view/emodal (구 Google Sites)에서 복사한 내용. 
 
 개편 때 고려할 것:
 - 현재 사이트는 원본 Google Sites를 그대로 재현한 상태라 디자인 변경은 `assets/style.css`와 `build.py`의 레이아웃 부분만 손보면 되고, 내용은 `content/*.json`이라 그대로 재사용 가능.
-- 도메인은 2026-12-31 emodal.kr로 이미 교체 완료(Search Console에 emodal.kr 등록·사이트맵 제출 필요).
+- 도메인은 2026-12-31 emodal.kr로 이미 교체 완료(Search Console에 도메인 속성 emodal.kr 등록·사이트맵 제출 완료. 소유권 확인용 TXT 레코드 google-site-verification은 Cloudflare DNS에 있으니 지우지 말 것).
 - 개편 후에도 SEO 설정(제목·설명·JSON-LD, 사이트맵)과 논문 두 섹션 구조는 유지할 것.
 
