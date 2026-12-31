@@ -56,7 +56,7 @@ def layout(page, body, banner=None, title="", home=False, nav_on=None):
 <link rel="canonical" href="{S["domain"]}{url(page)}"><meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:image" content="{e(img)}"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image">{ld}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}"><link rel="stylesheet" href="/assets/style.css"></head><body>
-<header><a class="brand" href="/"><img src="{e(S["logo"])}" alt="SSU"><span>{e(S["name"])}</span></a><nav>{items}</nav></header>
+<header><a class="brand" href="/"><img src="{e(S["logo"])}" alt="SSU"><span>{e(S["name"])}</span></a><nav>{items}</nav></header><script>document.querySelectorAll('.dd>a').forEach(function(a){{a.addEventListener('click',function(ev){{if(matchMedia('(hover:none)').matches&&!a.parentNode.classList.contains('open')){{ev.preventDefault();a.parentNode.classList.add('open')}}}})}});document.addEventListener('click',function(ev){{document.querySelectorAll('.dd.open').forEach(function(d){{if(!d.contains(ev.target))d.classList.remove('open')}})}})</script>
 {ban}<main>{body}</main></body></html>'''
 
 def write(page, h):
