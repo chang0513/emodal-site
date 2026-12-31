@@ -29,19 +29,21 @@ def layout(page, body, banner=None, title="", home=False, nav_on=None):
     img = S["domain"] + (banner or S["banners"]["home"])
     ld = ""
     if home or page == "people/professor":
-        org = {"@type": "ResearchOrganization", "name": "EMODAL", "alternateName": S["name_full"],
+        org = {"@type": "ResearchOrganization", "@id": S["domain"] + "/#lab", "name": "EMODAL", "alternateName": [S["name_full"], S["name_kr"]] + S["alt_names"],
                "url": S["domain"] + "/", "logo": S["domain"] + S["logo"], "email": S["email"],
-               "address": S["address"], "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Soongsil University", "alternateName": "숭실대학교"}}
-        per = {"@type": "Person", "name": "민선기", "alternateName": ["Seun Guy Min", "Min Seun Guy", "S. G. Min"],
+               "address": S["address"], "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Soongsil University", "alternateName": ["숭실대학교", "숭실대"]},
+               "founder": {"@id": S["domain"] + "/#min"}}
+        per = {"@type": "Person", "@id": S["domain"] + "/#min", "name": "민선기", "alternateName": ["민선기 교수", "Seun Guy Min", "Min Seun Guy", "S. G. Min"],
                "jobTitle": "Professor", "email": S["email"], "url": S["domain"] + "/people/professor/",
                "image": S["domain"] + S["people_photo"] if S.get("people_photo") else None,
-               "worksFor": {"@type": "CollegeOrUniversity", "name": "Soongsil University", "alternateName": "숭실대학교"},
+               "worksFor": [{"@type": "CollegeOrUniversity", "name": "Soongsil University", "alternateName": ["숭실대학교", "숭실대"]}, {"@id": S["domain"] + "/#lab"}],
                "alumniOf": ["Iowa State University", "University of Wisconsin-Madison"],
                "knowsAbout": ["Electric machines", "Motor design optimization", "Robotic actuators"]}
         per = {k: v for k, v in per.items() if v}
-        ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [org, per]}, ensure_ascii=False) + "</script>"
+        site = {"@type": "WebSite", "name": "EMODAL", "alternateName": S["name_kr"], "url": S["domain"] + "/", "inLanguage": "ko-KR"}
+        ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [site, org, per]}, ensure_ascii=False) + "</script>"
     if banner:
-        b = (f'<h1 class="bt">{e(S["name"])}</h1><p class="bs">{e(S["tagline"]).replace("&amp;", '<span class="amp">&amp;</span>')}</p>' if home
+        b = (f'<h1 class="bt">{e(S["name"])}</h1><p class="bs">{e(S["tagline"]).replace("&amp;", '<span class="amp">&amp;</span>')}</p><p class="bk">{e(S["name_kr"])}</p>' if home
              else f'<h1 class="bt">{e(title)}</h1>')
         pos = ";background-position:" + S.get("banner_pos", {}).get(page, "") if S.get("banner_pos", {}).get(page) else ""
         ban = f'<section class="banner{" home" if home else ""}" style="background-image:url({banner}){pos}"><div>{b}</div></section>'
@@ -92,7 +94,7 @@ d.forEach(function(x,i){{x.onclick=function(){{go(i)}}}});setInterval(function()
     # People
     pr = people["professor"]
     write("people/professor", layout("people/professor", f'''<div class="wrap prof"><img src="{e(pr["photo"])}" alt="{e(pr["name"])}">
-<div><div class="h1w"><h1 class="pn">{e(pr["name"])}</h1></div>{"".join(f'<p class="bio">{e(x)}</p>' for x in pr["bio"])}</div></div>''',
+<div><div class="h1w"><h1 class="pn">{e(pr["name"])}</h1></div>{f'<p class="pk">{e(pr["role_kr"])}</p>' if pr.get("role_kr") else ""}{"".join(f'<p class="bio">{e(x)}</p>' for x in pr["bio"])}</div></div>''',
         banner=B["professor"], title="Professor"))
     body = ""
     for g in people["students"]:

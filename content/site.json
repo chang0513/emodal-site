@@ -84,11 +84,11 @@
  "seo": {
   "index": {
    "title": "EMODAL | 민선기 교수 연구실 - 숭실대학교 전기기계 최적화 데이터 분석 연구실",
-   "desc": "숭실대학교 민선기 교수(Seun Guy Min)의 연구실 EMODAL (Electric Machines & Optimization Data Analysis Lab). 전기기기, 로봇 액추에이터, 정밀 전기기계 시스템, 에너지 변환 연구."
+   "desc": "숭실대학교(숭실대) 민선기 교수 연구실 EMODAL (Electric Machines & Optimization Data Analysis Lab). 민선기 교수(Seun Guy Min)의 전기기기, 로봇 액추에이터, 정밀 전기기계 시스템, 에너지 변환 연구."
   },
   "people/professor": {
-   "title": "민선기 교수 (Seun Guy Min) | 숭실대학교 EMODAL",
-   "desc": "민선기 교수(Seun Guy Min): 숭실대학교 교수. Iowa State University 학사, University of Wisconsin-Madison(WEMPEC) 석·박사. 전기기기 해석·설계·최적화 연구."
+   "title": "민선기 교수 (Seun Guy Min) | 숭실대학교 민선기 교수 연구실 EMODAL",
+   "desc": "숭실대학교(숭실대) 민선기 교수(Seun Guy Min). Iowa State University 학사, University of Wisconsin-Madison(WEMPEC) 석·박사. 전기기기·로봇 액추에이터 해석·설계·최적화 연구, EMODAL 연구실 운영."
   },
   "people/students": {
    "title": "학생 구성원 (Students) | 민선기 교수 연구실 EMODAL",
@@ -110,5 +110,12 @@
  "people_photo": "/assets/img/professor.png",
  "banner_pos": {
   "people/students": "bottom center"
- }
+ },
+ "name_kr": "숭실대학교 민선기 교수 연구실",
+ "alt_names": [
+  "민선기 연구실",
+  "민선기 교수 연구실",
+  "숭실대 민선기 연구실",
+  "숭실대 EMODAL"
+ ]
 }
